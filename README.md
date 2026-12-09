@@ -53,7 +53,7 @@ change with `--fuel`. It ranks plans in clean air; it does not predict races.
   Verstappen out-qualified his 2024 teammate in 96% of sessions.
 - **When do reliability problems appear?** Mechanical retirements hit 13.6% of starts in 2014 (hybrid era), fell to a low of
   2.9% in 2025, then jumped to 11.6% in 2026 under the new regulations - concentrated in the newest and struggling teams
-  (Cadillac 28%, Aston Martin 20% of starts).
+  (Cadillac 30%, Aston Martin 43% of starts).
 - **Who gains places on Sunday?** Average grid-to-finish delta by team (teams with <20 classified finishes are excluded).
 - **How dominant was the best team?** Top constructor's share of all points: peaked at 50% in 2002.
 
