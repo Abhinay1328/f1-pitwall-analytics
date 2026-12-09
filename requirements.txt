@@ -1,0 +1,7 @@
+duckdb>=1.0
+pandas>=2.0
+pyyaml>=6.0
+plotly>=5.20
+pytest>=8.0
+fastf1>=3.4
+numpy>=1.26
